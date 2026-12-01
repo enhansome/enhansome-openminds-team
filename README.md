@@ -108,10 +108,10 @@ A collection of awesome useful and awesome links, resources and shiny things for
 
 ### Studies
 
-* [Path to self-taught education in computer science](https://github.com/open-source-society/computer-science) ⭐ 211,681 | 🐛 34 | 🌐 HTML | 📅 2026-11-09
-* [CS Video Courses](https://github.com/Developer-Y/cs-video-courses) ⭐ 85,096 | 🐛 4 | 📅 2026-11-28  List of Computer Science courses with video lectures
-* [Awesome CS courses](https://github.com/prakhar1989/awesome-courses) ⭐ 73,258 | 🐛 67 | 📅 2023-05-04
-* [Math, sciences, physics video courses](https://github.com/Developer-Y/math-science-video-lectures) ⭐ 4,212 | 🐛 2 | 📅 2026-11-20
+* [Path to self-taught education in computer science](https://github.com/open-source-society/computer-science) ⭐ 211,726 | 🐛 33 | 🌐 HTML | 📅 2026-11-09
+* [CS Video Courses](https://github.com/Developer-Y/cs-video-courses) ⭐ 85,109 | 🐛 4 | 📅 2026-11-28  List of Computer Science courses with video lectures
+* [Awesome CS courses](https://github.com/prakhar1989/awesome-courses) ⭐ 73,291 | 🐛 67 | 📅 2023-05-04
+* [Math, sciences, physics video courses](https://github.com/Developer-Y/math-science-video-lectures) ⭐ 4,216 | 🐛 2 | 📅 2026-11-20
 * [Free computer sciences lecture courses](http://learnerstv.com/Free-Computer-Science-video-lecture-courses.htm)
 * [Google: Guide to technical development ](https://www.google.com/about/careers/students/guide-to-technical-development.html)
 * [MiftaSintaha's YouTube channel](https://www.youtube.com/channel/UC6-g6xhqyX14ENhZBC2fznw) : Computer sciences video tutorials
@@ -176,7 +176,7 @@ A collection of awesome useful and awesome links, resources and shiny things for
 
 ### eBooks
 
-* [Free programming books](https://github.com/EbookFoundation/free-programming-books) ⭐ 402,481 | 🐛 135 | 🌐 Python | 📅 2026-11-27 Freely available programming books
+* [Free programming books](https://github.com/EbookFoundation/free-programming-books) ⭐ 402,791 | 🐛 143 | 🌐 Python | 📅 2026-11-30 Freely available programming books
 * [it-ebooks](http://it-ebooks.info/)
 * [LibreBooks](http://librebooks.org/)
 * [ebook-dl](http://ebook-dl.com/)
@@ -331,17 +331,17 @@ A collection of awesome useful and awesome links, resources and shiny things for
 * Curriculum Vitae Template
   * [CV Template with Latex](https://github.com/saidziani/CV-Template) ⭐ 10 | 🐛 0 | 🌐 TeX | 📅 2018-06-23
 * A long list of (advanced) JavaScript questions, and their explanations
-  * [A long list of (advanced) JavaScript questions, and their explanations](https://github.com/lydiahallie/javascript-questions) ⭐ 65,251 | 🐛 56 | 📅 2024-08-04
+  * [A long list of (advanced) JavaScript questions, and their explanations](https://github.com/lydiahallie/javascript-questions) ⭐ 65,247 | 🐛 56 | 📅 2024-08-04
 * Algorithms and data structures implemented in JavaScript with explanations and links to further readings.
-  * [Algorithms and data structures implemented in JavaScript](https://github.com/trekhleb/javascript-algorithms) ⭐ 196,769 | 🐛 445 | 🌐 JavaScript | 📅 2026-07-26
+  * [Algorithms and data structures implemented in JavaScript](https://github.com/trekhleb/javascript-algorithms) ⭐ 196,778 | 🐛 445 | 🌐 JavaScript | 📅 2026-07-26
 * Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
-  * [System Design Primer](https://github.com/donnemartin/system-design-primer) ⭐ 379,758 | 🐛 647 | 🌐 Python | 📅 2026-09-15
+  * [System Design Primer](https://github.com/donnemartin/system-design-primer) ⭐ 379,904 | 🐛 647 | 🌐 Python | 📅 2026-09-15
 * GitHub Repository where we can play Chess. It depicts an awesome use of GitHub Actions.
-  * [Play Chess](https://github.com/timburgan/timburgan) ⭐ 1,196 | 🐛 8 | 📅 2026-11-29
+  * [Play Chess](https://github.com/timburgan/timburgan) ⭐ 1,197 | 🐛 8 | 📅 2026-12-01
 * A GitHub Repository where we can go through a whole Computer Science Degree.
   * [Open Source Computer Science](https://github.com/ForrestKnight/open-source-cs) ⭐ 23,798 | 🐛 41 | 📅 2025-06-11
 * An awesome Data Science repository to learn and apply for real world problems.
-  * [Awesome Data Science](https://github.com/academic/awesome-datascience) ⭐ 30,382 | 🐛 1 | 📅 2026-11-27
+  * [Awesome Data Science](https://github.com/academic/awesome-datascience) ⭐ 30,386 | 🐛 3 | 📅 2026-11-27
 
 ## Tools and Apps
 
@@ -362,7 +362,7 @@ A collection of awesome useful and awesome links, resources and shiny things for
 
 ### Text editors
 
-* [VSCodium](https://github.com/VSCodium/vscodium) ⭐ 34,336 | 🐛 144 | 🌐 Shell | 📅 2026-11-29 Free/Libre Open Source Software Binaries of VSCode
+* [VSCodium](https://github.com/VSCodium/vscodium) ⭐ 34,354 | 🐛 144 | 🌐 Shell | 📅 2026-11-29 Free/Libre Open Source Software Binaries of VSCode
 * [Atom](http://atom.io/)
 * [Brackets](http://brackets.io/)
 * [Sublime Text](https://www.sublimetext.com/)
@@ -451,4 +451,4 @@ A collection of awesome useful and awesome links, resources and shiny things for
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
